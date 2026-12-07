@@ -1,5 +1,4 @@
-import { useEffect } from 'react'
-import { Link, NavLink, Outlet, useLocation } from 'react-router-dom'
+import { Link, NavLink, Outlet } from 'react-router-dom'
 
 const LINKS = [['/dashboard', 'Dashboard'], ['/message', 'Message'], ['/url', 'URL'], ['/image', 'Image'], ['/history', 'History'], ['/safety', 'Safety']]
 
@@ -11,8 +10,6 @@ export const Logo = ({ size = 32 }: { size?: number }) => (
 )
 
 export default function Layout() {
-  const { pathname } = useLocation()
-    useEffect(() => { window.scrollTo(0, 0) }, [pathname])
   return (
     <>
       <header className="nav">
