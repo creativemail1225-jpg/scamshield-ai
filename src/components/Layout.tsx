@@ -12,7 +12,7 @@ export const Logo = ({ size = 32 }: { size?: number }) => (
 
 export default function Layout() {
   const { pathname } = useLocation()
-  useEffect(() => window.scrollTo(0, 0), [pathname])
+    useEffect(() => { window.scrollTo(0, 0) }, [pathname])
   return (
     <>
       <header className="nav">
